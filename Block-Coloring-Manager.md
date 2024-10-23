@@ -59,3 +59,12 @@ n 개의 요소가 정렬되어 있을 경우
 1 부터 n-1의 숫자 중 난수 하나를 정해 난수 순번의 요소와 n-1번째 요소를 바꿔치기 한다.
 
 위 과정을 1과 n-1의 값이 같아질 때까지 반복한다.
+
+## 실행 결과
+첫 번째 실행 시  
+
+![스크린샷(4)](https://github.com/user-attachments/assets/fafc2eae-d7bd-4ceb-bf2a-b98abb6b1540)
+
+두 번째 실행 시  
+
+![스크린샷(5)](https://github.com/user-attachments/assets/f15514d8-4776-41a2-b72f-b2619df14850)
